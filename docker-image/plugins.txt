@@ -21,7 +21,7 @@ jdk-tool:105.v6cc391d48d4c
 job-dsl:3759.v91c1108cc4dd
 junit:1458.1460.vd53b_087eeb_2c
 kubernetes:4565.v6759d0070e3d
-lockable-resources:1630.v143c1ce00b_b_5
+lockable-resources:1631.v4b_d4a_c04d4a_0
 matrix-project:954.v656d2cf610c4
 metrics:4.2.37-494.v06f9a_939d33a_
 opentelemetry:3.1605.v37c3e29857e5
